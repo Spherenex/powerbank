@@ -1,0 +1,67 @@
+.qr-scanner-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.qr-scanner-header {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+}
+
+.qr-scanner-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.qr-scanner-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+#qr-reader {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+#qr-reader video {
+    border-radius: 10px;
+    width: 100% !important;
+}
+
+#qr-reader__scan_region {
+    border: 2px solid #667eea !important;
+}
+
+#qr-reader__dashboard {
+    padding: 10px 0;
+}
+
+#qr-reader__dashboard_section {
+    text-align: center;
+}
+
+#qr-reader__dashboard_section_csr button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#qr-reader__dashboard_section_csr button:hover {
+    opacity: 0.9;
+}
